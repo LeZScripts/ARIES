@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/chat/:path*",
-      "destination": "https://aries-backend-xevf.onrender.com"
+      "destination": "https://aries-backend-xevf.onrender.com/chat/:path*"
     }
   ]
 }
