@@ -1,0 +1,29 @@
+{
+  "name": "Lekhit Zambre",
+  "handle": "LeZScripts",
+  "location": "Mumbai, India",
+  "timeZone": "Asia/Kolkata",
+  "timeZoneLabel": "IST",
+  "resume": "/Lekhit-Zambre-Resume.pdf",
+  "photo": "/profile.png?v=photoroom",
+  "headline": "Building the",
+  "words": [
+    "invisible.",
+    "backend."
+  ],
+  "focus": [
+    "Backend development",
+    "and applied AI."
+  ],
+  "marqueeRoles": [
+    "Full-Stack Developer",
+    "ML Engineer"
+  ],
+  "role": "Backend Developer & AI Enthusiast",
+  "intro": "I build APIs, full-stack applications and machine learning solutions using Python, FastAPI and React.",
+  "availability": "Open to full-time opportunities",
+  "bio": [
+    "I’m a final-year IT student at Shah and Anchor Kutchhi Engineering College in Mumbai. I enjoy designing APIs with Python and FastAPI, especially figuring out how to organize data and keep each user’s information private.",
+    "I’m also interested in how AI can help people understand their options. I built a resume matcher that compares a resume with a job description and highlights missing skills. For my final-year project, my team and I are building HireMinds AI, where candidates can practice mock interviews."
+  ]
+}

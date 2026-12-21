@@ -1,0 +1,118 @@
+[
+  {
+    "name": "Languages & frontend",
+    "items": [
+      {
+        "name": "Python",
+        "highlightOrder": 1
+      },
+      {
+        "name": "SQL",
+        "highlightOrder": 2
+      },
+      {
+        "name": "React.js",
+        "highlightOrder": 6
+      },
+      {
+        "name": "JavaScript"
+      }
+    ]
+  },
+  {
+    "name": "Backend & databases",
+    "items": [
+      {
+        "name": "FastAPI",
+        "highlightOrder": 3
+      },
+      {
+        "name": "REST APIs"
+      },
+      {
+        "name": "CRUD"
+      },
+      {
+        "name": "SQLAlchemy ORM",
+        "highlightOrder": 4
+      },
+      {
+        "name": "Pydantic",
+        "highlightOrder": 5
+      },
+      {
+        "name": "MySQL",
+        "highlightOrder": 7
+      },
+      {
+        "name": "SQLite",
+        "highlightOrder": 8
+      }
+    ]
+  },
+  {
+    "name": "Machine learning",
+    "items": [
+      {
+        "name": "Scikit-learn",
+        "highlightOrder": 9
+      },
+      {
+        "name": "TF-IDF"
+      },
+      {
+        "name": "Cosine Similarity"
+      }
+    ]
+  },
+  {
+    "name": "Tools & deployment",
+    "items": [
+      {
+        "name": "Git",
+        "highlightOrder": 10
+      },
+      {
+        "name": "GitHub"
+      },
+      {
+        "name": "Linux"
+      },
+      {
+        "name": "VS Code"
+      },
+      {
+        "name": "Jupyter Notebook"
+      },
+      {
+        "name": "Swagger UI"
+      },
+      {
+        "name": "Render"
+      },
+      {
+        "name": "Vercel"
+      }
+    ]
+  },
+  {
+    "name": "Core concepts",
+    "items": [
+      {
+        "name": "Object-Oriented Programming"
+      },
+      {
+        "name": "Data Structures and Algorithms"
+      },
+      {
+        "name": "Database Management Systems"
+      },
+      {
+        "name": "Operating Systems"
+      },
+      {
+        "name": "Computer Networks"
+      }
+    ]
+  }
+]

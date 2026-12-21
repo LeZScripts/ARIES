@@ -1,0 +1,113 @@
+[
+  {
+    "id": 6,
+    "title": "HireMinds AI",
+    "type": "Final Year Major Project · Team Project",
+    "year": "2026",
+    "tags": [
+      "Digital",
+      "Data"
+    ],
+    "desc": "Our team built a recruitment platform that matches resumes to jobs, explains candidate rankings and lets applicants practice with AI mock interviews.",
+    "tech": [
+      "Python",
+      "FastAPI",
+      "MySQL",
+      "React",
+      "Gemini"
+    ],
+    "githubUrl": "https://github.com/YashThombare02/HireMinds-AI"
+  },
+  {
+    "id": 4,
+    "title": "Analyze Your Resume",
+    "type": "Resume matching / Machine learning",
+    "year": "2026",
+    "tags": [
+      "Digital",
+      "Data"
+    ],
+    "desc": "Compare PDF resumes against a job description, spot missing skills and review past match scores.",
+    "tech": [
+      "Python",
+      "FastAPI",
+      "MySQL",
+      "Scikit-learn",
+      "React.js"
+    ],
+    "liveUrl": "https://analyze-your-resume-by-lekhit.vercel.app/",
+    "githubUrl": "https://github.com/LeZScripts/Analyze-your-resume"
+  },
+  {
+    "id": 5,
+    "title": "Task Management Dashboard",
+    "type": "Personal productivity / REST API",
+    "year": "2026",
+    "tags": [
+      "Digital"
+    ],
+    "desc": "Search, filter and complete tasks in a private dashboard. Each account can access only its own tasks.",
+    "tech": [
+      "Python",
+      "FastAPI",
+      "SQLite",
+      "JavaScript"
+    ],
+    "liveUrl": "https://todo-api-using-fastapi.onrender.com/",
+    "githubUrl": "https://github.com/LeZScripts/Todo-API-Using-FastAPI"
+  },
+  {
+    "id": 1,
+    "title": "LocalMart",
+    "type": "Full-stack Marketplace / MERN Stack",
+    "year": "2025",
+    "tags": [
+      "Digital"
+    ],
+    "desc": "Hyperlocal e-commerce platform connecting local merchants with buyers featuring inventory tracking, secure payments, and interactive vendor dashboards.",
+    "tech": [
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Redux"
+    ],
+    "githubUrl": "https://github.com/LeZScripts/LocalMart"
+  },
+  {
+    "id": 2,
+    "title": "Solar Power Prediction",
+    "type": "AI & Machine Learning / Python",
+    "year": "2025",
+    "tags": [
+      "Data"
+    ],
+    "desc": "Predictive machine learning pipeline forecasting solar power output using atmospheric weather data, Random Forest, and XGBoost regression.",
+    "tech": [
+      "Python",
+      "Scikit-learn",
+      "XGBoost",
+      "Pandas",
+      "Streamlit"
+    ],
+    "githubUrl": "https://github.com/LeZScripts/Solar-Power-Output-Predictor-Using-ML"
+  },
+  {
+    "id": 3,
+    "title": "Krishi Mitra",
+    "type": "AgriTech Smart Advisory System",
+    "year": "2025",
+    "tags": [
+      "Digital",
+      "Data"
+    ],
+    "desc": "Agricultural decision-support system analyzing soil quality, weather metrics, and crop yield forecasting for farmers.",
+    "tech": [
+      "React",
+      "FastAPI",
+      "Python",
+      "Machine Learning"
+    ],
+    "githubUrl": "https://github.com/lezscripts"
+  }
+]
