@@ -68,3 +68,31 @@ dialog p{color:var(--muted);line-height:1.6}
  section p{margin:7px 0 15px}.prompts{margin-top:12px}footer{padding:10px 0}
 }
 
+
+:root {
+  font-family: 'Inter Variable', sans-serif;
+}
+
+h1, h2, .brand, .speaker {
+  font-family: 'Space Grotesk Variable', sans-serif;
+}
+
+h1 {
+  font-size: clamp(32px, 6vw, 52px);
+  font-weight: 600;
+}
+
+h1 span {
+  color: #FF5F40;
+}
+
+.welcome-mark {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.welcome-mark .aries-mark {
+  width: 72px;
+  height: 72px;
+}

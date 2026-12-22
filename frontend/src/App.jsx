@@ -1,5 +1,5 @@
 import {useEffect,useRef,useState} from 'react'
-import Landscape,{Mark} from './Landscape'
+import {Mark} from './Landscape'
 import {stream} from './stream'
 import './App.css'
 
@@ -74,9 +74,9 @@ export default function App(){
     </header>
     <main className={empty?'welcome':'chat'}>
       {empty?<section>
-        <Landscape/>
-        <h1>Ask me about <em>Lekhit.</em></h1>
-        <p>I’m ARIES, Lekhit Zambre’s personal AI assistant.</p>
+        <div className="welcome-mark"><Mark/></div>
+        <h1>Hey, I’m <span>ARIES.</span></h1>
+        <p>Ask me about Lekhit’s skills, projects, and experience.</p>
       </section>:<div className="feed" ref={feed} onScroll={e=>{const el=e.currentTarget;follow.current=el.scrollHeight-el.scrollTop-el.clientHeight<90}}>
         {turns.map((t,i)=><article id={'turn'+i} key={i}>
           <div className="question">{t.question}</div>
