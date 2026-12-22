@@ -1,5 +1,26 @@
 [
   {
+  "id": 7,
+  "title": "ARIES",
+  "type": "Personal AI Assistant / Agentic AI",
+  "year": "2026",
+  "tags": [
+    "Digital",
+    "Data"
+  ],
+  "desc": "An AI-powered portfolio assistant that answers questions about my projects, skills and experience using custom tools, conversational memory and real-time response streaming.",
+  "tech": [
+    "Python",
+    "FastAPI",
+    "LangChain",
+    "LangGraph",
+    "Groq",
+    "React.js"
+  ],
+  "liveUrl": "https://talktoaries.vercel.app/",
+  "githubUrl": "https://github.com/LeZScripts/ARIES"
+},
+  {
     "id": 6,
     "title": "HireMinds AI",
     "type": "Final Year Major Project · Team Project",

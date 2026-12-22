@@ -12,7 +12,7 @@
       },
       {
         "name": "React.js",
-        "highlightOrder": 6
+        "highlightOrder": 8
       },
       {
         "name": "JavaScript"
@@ -34,19 +34,73 @@
       },
       {
         "name": "SQLAlchemy ORM",
-        "highlightOrder": 4
+        "highlightOrder": 6
       },
       {
         "name": "Pydantic",
-        "highlightOrder": 5
-      },
-      {
-        "name": "MySQL",
         "highlightOrder": 7
       },
       {
-        "name": "SQLite",
-        "highlightOrder": 8
+        "name": "MySQL",
+        "highlightOrder": 9
+      },
+      {
+        "name": "SQLite"
+      },
+      {
+        "name": "Session Management"
+      },
+      {
+        "name": "Response Streaming"
+      }
+    ]
+  },
+  {
+    "name": "Generative AI & Agentic AI",
+    "items": [
+      {
+        "name": "LangChain",
+        "highlightOrder": 4
+      },
+      {
+        "name": "LangGraph",
+        "highlightOrder": 5
+      },
+      {
+        "name": "Large Language Models (LLMs)"
+      },
+      {
+        "name": "AI Agents"
+      },
+      {
+        "name": "Prompt Engineering"
+      },
+      {
+        "name": "Tool Calling"
+      },
+      {
+        "name": "Custom Tools"
+      },
+      {
+        "name": "Conversational Memory"
+      },
+      {
+        "name": "Context Management"
+      },
+      {
+        "name": "Conversation Summarization"
+      },
+      {
+        "name": "Structured Output"
+      },
+      {
+        "name": "Agent Middleware"
+      },
+      {
+        "name": "Groq API"
+      },
+      {
+        "name": "OpenAI API"
       }
     ]
   },
@@ -54,14 +108,22 @@
     "name": "Machine learning",
     "items": [
       {
-        "name": "Scikit-learn",
-        "highlightOrder": 9
+        "name": "Scikit-learn"
+      },
+      {
+        "name": "Pandas"
       },
       {
         "name": "TF-IDF"
       },
       {
         "name": "Cosine Similarity"
+      },
+      {
+        "name": "Random Forest"
+      },
+      {
+        "name": "XGBoost"
       }
     ]
   },
@@ -86,6 +148,9 @@
       },
       {
         "name": "Swagger UI"
+      },
+      {
+        "name": "uv"
       },
       {
         "name": "Render"
