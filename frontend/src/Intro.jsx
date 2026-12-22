@@ -34,7 +34,7 @@ export default function Intro() {
             ))}
             <path d="M180 0 Q181 10 190 11 Q181 12 180 22 Q179 12 170 11 Q179 10 180 0"/>
           </svg>
-          <div className="intro-ram" />
+          <img className="intro-mark" src="/aries-ai.svg" alt="" />
         </div>
         <div className="intro-title">
           {Array.from('ARIES', (letter, i) => (
@@ -50,3 +50,4 @@ export default function Intro() {
     </dialog>
   )
 }
+

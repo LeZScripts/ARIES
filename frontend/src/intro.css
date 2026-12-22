@@ -9,8 +9,8 @@ dialog.intro {
   max-height: none;
   border: 0;
   border-radius: 0;
-  color: #fff3e4;
-  background: radial-gradient(ellipse at 50% 43%, #28170f, #100f0e 55%);
+  color: var(--text);
+  background: radial-gradient(ellipse at 50% 43%, color-mix(in srgb, var(--accent) 9%, var(--background)), var(--background) 55%);
   animation: intro-out 380ms ease-in 2380ms forwards;
 }
 .intro[open] { display: grid; place-items: center }
@@ -22,21 +22,25 @@ dialog.intro {
   position: relative;
   margin: auto;
 }
-.intro-sky svg { width: 100%; fill: #ffb371; animation: orbit-in 1s ease-out both }
+.intro-sky svg { width: 100%; fill: var(--accent); animation: orbit-in 1s ease-out both }
 .intro-sky ellipse {
   fill: none;
-  stroke: #ff8e4e;
+  stroke: var(--accent);
   stroke-width: .75;
   stroke-opacity: .48;
   stroke-dasharray: 1;
   animation: trace-orbit 1.1s ease-out both;
 }
-.intro-ram {
+/* Use the approved dual-tone artwork rather than recoloring a mask. */
+.intro-mark {
   position: absolute;
-  inset: 24% 35%;
-  mask: url('/aries.svg') center / contain no-repeat;
-  background: linear-gradient(112deg, #fb6017 36%, #ffda9e 50%, #fb6017 64%) 100% 0 / 350% 100%;
-  animation: horns 620ms ease-out both, glint 1.15s 550ms ease-in-out forwards;
+  inset: 5% 0;
+  margin: auto;
+  width: 38%;
+  height: 90%;
+  object-fit: contain;
+  mix-blend-mode: lighten;
+  animation: mark-in 720ms cubic-bezier(.2,.75,.24,1) both;
 }
 .intro-title {
   display: flex;
@@ -49,25 +53,25 @@ dialog.intro {
   margin: 16px auto 0;
   font: clamp(17px, 2vw, 23px)/1.5 Georgia, serif;
   text-wrap: balance;
-  color: #e1cdbb;
+  color: var(--text);
   animation: rise 400ms 420ms both;
 }
-.intro-name b { font-weight: normal; color: #ff8847 }
+.intro-name b { font-weight: normal; color: var(--accent) }
 .intro-skip {
   position: absolute;
   bottom: max(16px, env(safe-area-inset-bottom));
   right: 4vw;
   padding: 12px;
   font-size: 14px;
-  color: #c1ada0;
+  color: var(--muted);
 }
 .intro-skip:focus:not(:focus-visible) { outline: none }
 @keyframes trace-orbit { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
 @keyframes orbit-in { from { opacity: 0; transform: rotate(-18deg) scale(.78) } }
-@keyframes horns { from { clip-path: inset(0 50%); transform: scale(.75) } to { clip-path: inset(0) } }
-@keyframes glint { to { background-position: 0 0 } }
+@keyframes mark-in { from { opacity: 0; transform: scale(.72) } to { opacity: 1; transform: scale(1) } }
 @keyframes rise { from { opacity: 0; transform: translateY(14px) } }
 @keyframes intro-out { to { opacity: 0; transform: scale(1.045) } }
 @media (prefers-reduced-motion: reduce) {
   dialog.intro, .intro * { animation: none !important }
 }
+
