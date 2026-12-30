@@ -1,7 +1,7 @@
 import {memo} from 'react'
 
 export function Mark(){
-  return <img className="aries-mark" src="/aries-ai.svg" alt="" width="42" height="42" />
+  return <img className="aries-mark" src="/aries-ribbon.png" alt="" width="42" height="42" />
 }
 
 export default memo(function Landscape(){

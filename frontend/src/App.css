@@ -1,6 +1,6 @@
 header,nav,.brand,.bar,.prompts,.speaker,.tools{display:flex;align-items:center}
 header{padding:24px 3.6vw;justify-content:space-between}
-.aries-mark{display:block;object-fit:contain;mix-blend-mode:lighten;flex:none}
+.aries-mark{display:block;object-fit:contain;flex:none}
 .brand{gap:12px;font:24px Georgia,serif;letter-spacing:3px}
 .prompts svg,.waiting,[role=alert]{color:var(--accent)}
 nav{gap:24px;color:var(--text);font-size:14px}
@@ -95,4 +95,45 @@ h1 span {
 .welcome-mark .aries-mark {
   width: 72px;
   height: 72px;
+}
+
+/* ARIES ribbon motion */
+.welcome-mark {
+  position: relative;
+}
+
+.welcome-mark .aries-mark {
+  pointer-events: none;
+  filter: drop-shadow(0 0 5px rgba(255, 95, 64, .32));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .welcome-mark .aries-mark {
+    animation: ariesPulse 4s ease-in-out infinite;
+  }
+
+  .welcome-mark::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    width: 72px;
+    height: 72px;
+    margin: auto;
+    pointer-events: none;
+    background: linear-gradient(112deg, transparent 39%, rgba(255, 245, 218, .65) 50%, transparent 61%)
+                100% 50% / 300% 100% no-repeat;
+    -webkit-mask: url("/aries-ribbon.png") center / contain no-repeat;
+    mask: url("/aries-ribbon.png") center / contain no-repeat;
+    animation: ariesSweep 8s infinite;
+  }
+}
+
+@keyframes ariesPulse {
+  0%, 100% { filter: drop-shadow(0 0 3px rgba(255, 95, 64, .23)); }
+  50% { filter: brightness(1.09) drop-shadow(0 0 9px rgba(255, 95, 64, .69)); }
+}
+
+@keyframes ariesSweep {
+  0%, 15% { background-position: 100% 50%; }
+  33%, 100% { background-position: 0% 50%; }
 }
